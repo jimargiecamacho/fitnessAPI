@@ -1,0 +1,68 @@
+Objective: ExpressJS API - Fitness Tracker
+
+1. What is the main objective of the project?
+    - ExpressJS API - Fitness Tracker with Simple CRUD functionalities
+
+2. Who are the target users of the application?
+    - Gym subscribers
+
+3. What are the core features or functionalities required?
+
+    - Basic CRUD operations for managing inventory items (Create, Read, Update, Delete).
+        - Authenticated user ability to add a new workout.
+        - Authenticated user ability to retrieve all workouts.
+        - Authenticated user to update an existing workout.
+        - Authenticated user to delete a workout.
+
+4. What data will the application need to store and manage?
+
+    - Workout
+        - name
+        - duration
+
+    - User information 
+        - email
+        - password
+
+5. Are there any specific technical requirements or constraints?
+
+    - Express.js API.
+    - MongoDB with Mongoose for data storage and management.
+    - RESTful Architecture.
+
+6. What are the security and authentication requirements?
+
+    - Token-based Authentication (JWT).
+    - Brcypt hash
+
+7. What are your routes and controllers?
+
+    Routes:
+
+    User
+
+    POST /users/login - User login route.
+    POST /users/register - User registration route.
+
+    Workout Routes:
+
+    POST /workouts/addWorkout - Add a new workout.
+    GET /workouts/getMyWorkouts - Retrieve all workouts
+    PUT /workouts/updateWorkout/:id - Update an existing workout.
+    DELETE /workouts/deleteWorkout/:id - Delete a workout by its ID.
+    PATCH /workouts//completeWorkoutStatus/:id - Update a workout status
+
+    Controllers:
+
+    User Controller:
+
+    login
+    register
+
+    Workout Controller:
+
+    addWorkout
+    getMyWorkouts
+    updateWorkout
+    deleteWorkout
+    completeWorkoutStatus
